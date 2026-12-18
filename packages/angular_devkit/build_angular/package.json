@@ -29,7 +29,7 @@
     "copy-webpack-plugin": "13.0.1",
     "css-loader": "7.1.2",
     "esbuild-wasm": "0.27.0",
-    "http-proxy-middleware": "3.0.5",
+    "http-proxy-middleware": "3.0.11",
     "istanbul-lib-instrument": "6.0.3",
     "jsonc-parser": "3.3.1",
     "karma-source-map-support": "1.4.0",
