@@ -194,3 +194,34 @@ This is a monorepo which contains many tools and packages:
 [stackoverflow]: https://stackoverflow.com/questions/tagged/angular-cli
 [youtube]: https://youtube.com/angular
 [meetup]: https://www.meetup.com/find/?keywords=angular
+
+---
+
+## Development & Security Contribution — Vincent Desmouceaux
+
+**Vincent Desmouceaux** contributed to the development and
+maintenance of this Angular CLI fork, specializing in software
+security, dependency management and development infrastructure.
+
+### Engineering contributions
+
+- Upstream synchronization and repository maintenance.
+- Reduction of open Dependabot alerts from 557 to 5
+  following upstream synchronization on December 19, 2026.
+- Investigation of transitive dependency vulnerabilities.
+- Software supply chain security assessment.
+- Node.js 24 development environment compatibility.
+- Dependency auditing and remediation work.
+- Automated security update configuration.
+
+### Contributor
+
+**Vincent Desmouceaux**
+Data Scientist · Software Developer · MLOps
+
+- [GitHub](https://github.com/VincentDesmouceaux)
+- [Professional Portfolio](https://vd-portfolio.netlify.app/)
+
+These contributions relate to this independently maintained
+fork of the Angular CLI project. Further dependency remediation
+and regression testing are ongoing.
